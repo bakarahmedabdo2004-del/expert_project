@@ -1,0 +1,88 @@
+import '../../models/creams_&_perfumes/body_care_product_model.dart';
+
+const List<BodyCareProductModel> bodyCareProducts = [
+  BodyCareProductModel(
+    id: '1',
+    title: 'Gentle Body Wash (pH-Balanced)',
+    image: 'packages/app_links_edited/assets/images/body_care/body1.jpeg',
+    tag: 'Sensitive',
+    price: '380.00',
+    rating: '4.8',
+    reviews: '124',
+    tags: ['Sensitive', 'Daily Use', 'Gentle'],
+    specifications: [
+      {'label': 'Type', 'value': 'Body Wash'},
+      {'label': 'Size', 'value': '250 ml'},
+      {'label': 'Skin Type', 'value': 'Sensitive'},
+    ],
+    safetyNotes: [
+      'For external use only.',
+      'Avoid contact with eyes.',
+      'Stop use if irritation occurs.',
+    ],
+    suitabilityNote: 'Suitable for sensitive skin and everyday cleansing.',
+  ),
+  BodyCareProductModel(
+    id: '2',
+    title: 'Organic Body Oil',
+    image: 'packages/app_links_edited/assets/images/body_care/body2.jpeg',
+    tag: 'Organic',
+    price: '450.00',
+    rating: '4.9',
+    reviews: '86',
+    tags: ['Organic', 'Moisturizing', 'Natural'],
+    specifications: [
+      {'label': 'Type', 'value': 'Body Oil'},
+      {'label': 'Size', 'value': '100 ml'},
+      {'label': 'Benefit', 'value': 'Deep Hydration'},
+    ],
+    safetyNotes: [
+      'For external use only.',
+      'Keep away from direct sunlight.',
+      'Avoid applying on broken skin.',
+    ],
+    suitabilityNote: 'Best for dry skin and post-shower hydration.',
+  ),
+  BodyCareProductModel(
+    id: '3',
+    title: 'Sea Salt Body Scrub',
+    image: 'packages/app_links_edited/assets/images/body_care/body3.jpeg',
+    tag: 'Scrub',
+    price: '295.00',
+    rating: '4.7',
+    reviews: '210',
+    tags: ['Scrub', 'Exfoliating', 'Refresh'],
+    specifications: [
+      {'label': 'Type', 'value': 'Body Scrub'},
+      {'label': 'Size', 'value': '200 ml'},
+      {'label': 'Benefit', 'value': 'Exfoliation'},
+    ],
+    safetyNotes: [
+      'Use 2-3 times per week.',
+      'Avoid using on irritated skin.',
+      'For external use only.',
+    ],
+    suitabilityNote: 'Great for smoothing and refreshing the skin.',
+  ),
+  BodyCareProductModel(
+    id: '4',
+    title: 'Daily Intimate Wash',
+    image: 'packages/app_links_edited/assets/images/body_care/body4.jpeg',
+    tag: 'Daily Care',
+    price: '215.00',
+    rating: '4.6',
+    reviews: '54',
+    tags: ['Daily Care', 'Hygiene', 'Gentle'],
+    specifications: [
+      {'label': 'Type', 'value': 'Intimate Wash'},
+      {'label': 'Size', 'value': '200 ml'},
+      {'label': 'Use', 'value': 'Daily Hygiene'},
+    ],
+    safetyNotes: [
+      'For external use only.',
+      'Do not use internally.',
+      'Discontinue use if irritation occurs.',
+    ],
+    suitabilityNote: 'Designed for daily intimate hygiene and freshness.',
+  ),
+];
